@@ -1,0 +1,26 @@
+Vendor ID,Vendor Name,City,Payment Terms,Vendor Category
+V001,ABC Logistics,Hyderabad,Net 30,Logistics
+V002,XYZ Freight,Chennai,Net 45,Freight
+V003,Fast Cargo,Bengaluru,Net 30,Transport
+V004,Blue Transport,Mumbai,Net 60,Transport
+V005,Green Freight,Pune,Net 30,Freight
+V006,Sky Movers,Hyderabad,Net 45,Logistics
+V007,Prime Cargo,Delhi,Net 30,Transport
+V008,Swift Logistics,Kolkata,Net 60,Logistics
+V009,Metro Freight,Hyderabad,Net 45,Freight
+V010,Express Movers,Chennai,Net 30,Logistics
+V011,Vendor 11,Bengaluru,Net 30,Logistics
+V012,Vendor 12,Bengaluru,Net 45,Logistics
+V013,Vendor 13,Chennai,Net 30,Transport
+V014,Vendor 14,Hyderabad,Net 60,Transport
+V015,Vendor 15,Delhi,Net 30,Transport
+V016,Vendor 16,Mumbai,Net 30,Logistics
+V017,Vendor 17,Hyderabad,Net 30,Logistics
+V018,Vendor 18,Delhi,Net 60,Logistics
+V019,Vendor 19,Delhi,Net 30,Transport
+V020,Vendor 20,Bengaluru,Net 60,Transport
+V021,Vendor 21,Mumbai,Net 30,Freight
+V022,Vendor 22,Delhi,Net 45,Logistics
+V023,Vendor 23,Chennai,Net 60,Freight
+V024,Vendor 24,Pune,Net 45,Logistics
+V025,Vendor 25,Chennai,Net 45,Logistics
